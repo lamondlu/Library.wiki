@@ -7,5 +7,5 @@
 * When the last domain event finished(success or failure), it will send the result with the unqiue id of assigned command to the SignalR server.
 * All the clients will retrieve the message, if the client hold an same unique id, it will show the success or error message and do the follwing opeation.
 
-## 如何避免一个RabbitMQ消费者实例由于发生错误而中止，其正在处理的消息被其他RabbitMQ消费者实例重复消费。
-## 如果判断服务器已经满负荷，评判标准是什么
+## How to prevent the RabbitMQ consumer from consuming one message again if got some issue when consuming this message?
+## How to justify the server has overloaded?
