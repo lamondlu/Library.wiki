@@ -1,1 +1,1 @@
-Welcome to the BookLibrary wiki!
+Welcome to the Library wiki!
