@@ -13,9 +13,12 @@
 The handler connect RabbitMQ with Work Queue, so when all the handlers are overload, it is easy to start another new handler instance to handle extra command/event.
 
 # SignalR 
-SignalR support Scaleout. 
+SignalR support Scaleout. It use the backplane to sync the message among different SignalR instance.
+There are 3 type backplane.
+* Azure Service Bus.
+* Redis
+* SQL Server
 
-![](https://github.com/lamondlu/Library/blob/master/Documents/Architecture/scaleout1.png)
 ![](https://github.com/lamondlu/Library/blob/master/Documents/Architecture/scaleout2.png)
 
 How to enable Scaleout in SignalR?
