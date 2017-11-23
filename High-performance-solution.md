@@ -9,9 +9,9 @@
 # 报表数据库
 当数据查询性能成为瓶颈时，可以搭建SQL Server故障转移集群(搭建方法参见[链接](https://www.lovelysyh.com/post/always-on)), 创建多个辅助库，分担数据库压力。
 
-# 业务处理程序部分
-由于业务处理程序使用发布/订阅模式关联RabbitMQ消息服务，所以当业务处理程序满负荷时，只需要在新服务器上新开一个业务处理程序即可(需要保证新服务器可以连接到RabbitMQ服务器)
+# Handlers
+The handler connect RabbitMQ with Work Queue, so when all the handlers are overload, it is easy to start another new handler instance to handle extra command/event.
 
 # SignalR 
-SignalR support Scaleout(Introduction to Scaleout in SignalR[Link](https://docs.microsoft.com/en-us/aspnet/signalr/overview/performance/scaleout-in-signalr))
+SignalR support Scaleout(How to enable Scaleout in SignalR[Link](https://docs.microsoft.com/en-us/aspnet/signalr/overview/performance/scaleout-in-signalr))
 
