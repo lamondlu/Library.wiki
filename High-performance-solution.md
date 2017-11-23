@@ -13,12 +13,13 @@
 The handler connect RabbitMQ with Work Queue, so when all the handlers are overload, it is easy to start another new handler instance to handle extra command/event.
 
 # SignalR 
-SignalR support Scaleout
+SignalR support Scaleout. 
 
 ![](https://github.com/lamondlu/Library/blob/master/Documents/Architecture/scaleout1.png)
 ![](https://github.com/lamondlu/Library/blob/master/Documents/Architecture/scaleout2.png)
 
 How to enable Scaleout in SignalR?
+
 [Link](https://docs.microsoft.com/en-us/aspnet/signalr/overview/performance/scaleout-in-signalr))
 
 
